@@ -318,7 +318,19 @@ function App() {
           </details>
           <details>
             <summary>Apakah ada layanan fisioterapi home visit di Bandung?</summary>
-            <p>Ada. Layanan Pulih di Rumah adalah fisioterapi panggilan Bandung — terapis datang ke rumahmu di seluruh Kota Bandung, Senin–Sabtu 08.00–19.00. Atur jadwal lewat WhatsApp dan siapkan ruang yang cukup untuk bergerak.</p>
+            <p>Ada. Layanan Pulih di Rumah adalah fisioterapi panggilan Bandung — terapis datang ke rumahmu di Bandung dan sekitarnya, Senin–Sabtu 08.00–19.00. Atur jadwal lewat WhatsApp dan siapkan ruang yang cukup untuk bergerak.</p>
+          </details>
+          <details>
+            <summary>Apa itu fisioterapi home care?</summary>
+            <p>Fisioterapi home care adalah layanan fisioterapi yang dilakukan di rumah pasien, bukan di klinik. Fisioterapis datang ke rumahmu, memeriksa gerak dan fungsimu, lalu menyusun latihan yang bisa dilanjutkan di rumah.</p>
+          </details>
+          <details>
+            <summary>Berapa biaya fisioterapi home care di Bandung?</summary>
+            <p>Biaya dan paket berbeda-beda tergantung layanan dan lokasi kunjungan. Hubungi kami lewat WhatsApp untuk konfirmasi harga dan ketersediaan jadwal terbaru — CS akan membantu memilih yang sesuai kebutuhanmu.</p>
+          </details>
+          <details>
+            <summary>Wilayah mana saja yang dilayani home visit?</summary>
+            <p>Layanan Pulih di Rumah melayani Majalaya dan sekitarnya, Kabupaten Bandung. Kalau lokasimu di luar area itu, hubungi kami lewat WhatsApp — kami akan bantu cek apakah kunjungan memungkinkan.</p>
           </details>
           <details>
             <summary>Apa yang perlu disiapkan untuk sesi pertama?</summary>
